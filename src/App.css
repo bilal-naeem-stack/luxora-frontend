@@ -1,4 +1,4 @@
-nav{
+nav {
   background-color: #111111;
   color: white;
   padding: 20px 50px;
@@ -6,6 +6,7 @@ nav{
   justify-content: space-between;
   align-items: center;
 }
+
 .logo {
   color: #d4af37;
   font-size: 28px;
@@ -45,6 +46,7 @@ nav{
   background: #d4af37;
   color: #111;
 }
+
 .hero {
   background: linear-gradient(135deg, #0d0d0d 0%, #1c1a17 100%);
   color: #f8f6f2;
@@ -93,6 +95,7 @@ nav{
 .hero-btn:hover {
   background-color: #e5c158;
 }
+
 .categories-section {
   padding: 70px 50px;
   background-color: #f8f6f2;
@@ -139,6 +142,7 @@ nav{
   color: #cccccc;
   font-size: 14px;
 }
+
 .category-img {
   width: 100%;
   height: 280px;
@@ -147,4 +151,76 @@ nav{
   border-bottom: 1px solid #d4af37;
   margin-bottom: 16px;
   display: block;
+}
+
+/* ================= MOBILE & TABLET RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 60vh;
+    padding: 40px 16px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .categories-section {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 24px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .category-card {
+    padding: 24px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 24px;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .nav-actions button {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .category-img {
+    height: 240px;
+  }
 }
